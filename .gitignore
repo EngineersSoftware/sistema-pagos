@@ -1,0 +1,30 @@
+# --- Java & Maven ---
+# Ignorar las clases compiladas (.class)
+target/
+
+# --- IntelliJ IDEA ---
+# Ignorar archivos de configuración del IDE
+.idea/
+*.iml
+*.iws
+out/
+
+# --- Eclipse ---
+.settings/
+.classpath
+.project
+bin/
+
+# --- Logs del Sistema ---
+# No queremos subir los archivos de log locales al repositorio
+logs/
+*.log
+
+# --- Archivos de Sistema Operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Configuración Sensible ---
+# Si luego creas un archivo de claves o passwords
+.env
+secret.properties
