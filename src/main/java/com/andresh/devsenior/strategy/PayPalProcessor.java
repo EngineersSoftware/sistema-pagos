@@ -11,7 +11,6 @@ public class PayPalProcessor implements PaymentProcessor {
 
     private static final Logger LOG = LoggerFactory.getLogger(PayPalProcessor.class);
 
-
     @Override
     public void process(PaymentRequest request) throws GatewayTimeoutException {
        LOG.info("[PayPal] Iniciando sesion para el usuario vinculado a la transaccion {}", request.transactionId());
